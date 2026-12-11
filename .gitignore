@@ -1,0 +1,7 @@
+# 資料和預測檔不進版控，只保留資料夾
+data/archive/*
+data/processed/*
+outputs/predictions/*
+!**/.gitkeep
+
+__pycache__/
